@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ทำการสั่งซื้อ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="products.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+          <a href="web.html">
+            <img src="https://inwfile.com/s-a/8r4ton.jpg" class="logonav">
+          </a>
+          <div class="nav-profile">
+              <p class="nav-profile-name"></p>
+              <button onclick="openlogin()" class="boxlogin">
+                Log in
+              </button>
+              <div onclick="openCart()" style="cursor: pointer;" class="nav-profile-cart">
+                <i class="fas fa-cart-shopping"></i>
+                <div id="cartcount" class="cartcount" style="display: none;">
+                  0
+                </div>
+              </div>
+          </div>
+        </div>
+    </nav>
+
+    <div class="container">
+      <a href="web.html"><button  class="fas fa-arrow-left"></button></a>
+        <h2 class="top">ทำการสั่งซื้อ</h2>
+        <div>
+            <h3>เลือกที่อยู่สำหรับจัดส่ง</h3>
+            <p>ชื่อ : XXX</p>
+            <p>เบอร์โทร : XXX</p>
+            <p>บ้านเลขที่ : XXX</p>
+            <p>รหัสไปรษณีย์ : XXXXX</p>
+        </div>
+
+        <div class="product-and-payment">
+            <div class="product-details">
+                <img class="imgproduct" src="https://images.unsplash.com/photo-1555378322-a8e1515568e4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Product Image">
+                <div>
+                    <h4>รายละเอียดสินค้า</h4>
+                    <p>ชื่อ : PF Flyers</p>
+                    <p>ประเภท : shoe</p>
+                    <p>จำนวน : 1</p>
+                </div>
+            </div>
+
+            <div class="payment-method">
+                <h4>วิธีการชำระเงิน</h4>
+                <img src="https://images-ext-1.discordapp.net/external/4-JaLXvnwW4o2ufj4vM_TOd-Sq-7IrilzaOghCPftus/https/upload.wikimedia.org/wikipedia/en/thumb/f/f0/Krung_Thai_Bank_logo.svg/1024px-Krung_Thai_Bank_logo.svg.png?format=webp&quality=lossless&width=676&height=676" alt="Mobile Banking - Krungthai NEXT">
+                <h5>Mobile Banking - Krungthai NEXT</h5>
+        <div class="order-summary">
+            <h4>ข้อมูลชำระเงิน</h4>
+            <h4>รายการสั่งซื้อ: ฿ 4,500</h4>
+            <h4>การจัดส่ง: ฿ 50</h4>
+            <h4>ยอดชำระเงินทั้งหมด: ฿ 4,550</h4>
+        </div>
+            </div>
+        </div>
+        <div class="total-amount">
+          <p>ยอดชำระเงิน : ฿ 4,550</p>
+          <a href="conferm payment.html"><button class="buy">สั่งซื้อสินค้า</button></a>
+        </div>
+      </div>
+</body>
+</html>
